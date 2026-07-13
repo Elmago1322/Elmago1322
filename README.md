@@ -2,7 +2,7 @@ Hey there I`m Hamisi Bravine.
 
 🌱 I’m currently learning programming as well as web development
 😄 Pronouns: Co & Der
-⚡ Fun fact: Extrmely antisocial
+⚡ Tip fact: Extremely antisocial
 
 <!--
 **Elmago1322/Elmago1322** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
